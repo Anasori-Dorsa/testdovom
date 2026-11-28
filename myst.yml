@@ -4,7 +4,7 @@ project:
   plugins:
     - ./render-c-magic.mjs
   toc:
-    - file: part_two.ipynb
+    - file: part-two.ipynb
 site:
   template: book-theme
   title: "بخش دوم: داده‌ها و عملگرها"
